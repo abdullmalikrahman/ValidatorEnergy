@@ -26,8 +26,8 @@ RE-Valid/
 
 ### 1. Prerequisites
 - [Docker Desktop](https://www.docker.com/products/docker-desktop/) — required for database services
-- Node.js 18+ (already installed)
-- Python 3.11+ (already installed)
+- Node.js 18+ 
+- Python 3.11+ 
 
 ### 2. Start Services (Docker)
 ```bash
